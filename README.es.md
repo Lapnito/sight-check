@@ -1,196 +1,177 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Sight Check: Eye Chart Game" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="Sight Check: Eye Chart Game" width="120" height="120" /></p>
 
-<h1 align="center">Sight Check: Eye Chart Game — ¿Puedes leer las letras más pequeñas? El juego de la tabla optométrica para iPhone y Android</h1>
+# Sight Check: Eye Chart Game
 
-<p align="center">
-  <b>Un juego casual y gratuito inspirado en las clásicas tablas de letras del oculista. Aléjate de la pantalla, lee en voz alta filas de letras cada vez más pequeñas, guarda tu puntuación y supera tu propio récord. Reta a amigos y familia. Gratis para siempre, sin anuncios, sin cuenta, totalmente sin conexión: tus resultados nunca salen de tu iPhone.</b>
-</p>
+<details>
+<summary>🌐 Español · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052">
-    <img src="https://img.shields.io/badge/App%20Store-Descargar-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Descargar en el App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck">
-    <img src="https://img.shields.io/badge/Google%20Play-Descargar-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plataforma-iOS%20%7C%20Android-blue" />
-  <img src="https://img.shields.io/badge/Precio-Gratis-success" />
-  <img src="https://img.shields.io/badge/Privacidad-No%20se%20recopilan%20datos-brightgreen" />
-  <img src="https://img.shields.io/badge/Categor%C3%ADa-Juegos%20%2F%20Puzle-orange" />
-  <img src="https://img.shields.io/badge/Sin%20conexi%C3%B3n-S%C3%AD-blueviolet" />
-  <img src="https://img.shields.io/badge/Idiomas-20-yellow" />
-  <img src="https://img.shields.io/badge/Desarrollador-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Idiomas:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **Importante:** Sight Check es un **juego de entretenimiento, nada más**. **No** es un dispositivo médico, **no** diagnostica ninguna afección y **no** sustituye una revisión de la vista profesional. No puede medir la salud de tus ojos. Si tienes cualquier duda sobre tu visión, acude a un óptico-optometrista o a un oftalmólogo.
+</details>
 
 ## ¿Qué es Sight Check?
 
-**Sight Check: Eye Chart Game** es un juego casual y gratuito para iPhone y Android inspirado en la clásica tabla optométrica que cuelga en la consulta de cualquier oculista. Las reglas las conoce todo el mundo: **aléjate de la pantalla y lee las letras en voz alta**, empezando por las filas grandes y cómodas hasta llegar a letras tan diminutas que ponen a prueba la paz familiar.
+Sight Check es una aplicación gratuita para iPhone y Android del desarrollador checo lapnito.cz s.r.o. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app. La app no muestra anuncios. Tus datos se quedan en tu teléfono.
 
-Todos hemos entrecerrado los ojos ante esa cartilla de letras pensando "¿podría leer una fila más?". Sight Check convierte ese momento en un juego que puedes disfrutar en cualquier parte: en casa, en una fiesta, en la oficina o en el sofá. Lee cada fila, avanza hacia letras cada vez más pequeñas, **guarda tus resultados y supera tu mejor marca**. Después pásale el móvil a un amigo, a tu hermano o a tu abuela y comprobad quién lee la fila más pequeña desde el otro lado del salón.
+[**App Store**](https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck)
 
-No necesitas nada más que tu teléfono. Sin versiones de prueba, sin monedas, sin "pack premium".
+## ¿Qué puede hacer Sight Check?
 
-**Para iPhone y Android. Gratis para siempre. Sin anuncios, sin compras dentro de la app, sin cuenta ni registro. Funciona totalmente sin conexión: tus puntuaciones nunca salen de tu móvil.**
+Un juego casual inspirado en las clásicas tablas optométricas. Lee letras pequeñas, supera tu récord y desafía a tus amigos. Solo con fines de entretenimiento - no es un dispositivo médico ni sustituye un examen de la vista profesional. Sin anuncios y con la privacidad como prioridad: tus resultados permanecen en tu dispositivo.
 
-## ¿Cuándo abre alguien esta app?
+## ¿Cuándo elegir Sight Check y cuándo otra app?
 
-| Momento | Qué hace Sight Check |
-|---------|----------------------|
-| Discusión en la cena familiar sobre quién tiene "vista de águila" | Duelo pasándose el móvil por el salón; la pantalla de puntuación zanja el debate |
-| Alguien sale del oculista y piensa "¿cómo le iría al resto de la familia?" | La experiencia de la tabla de letras en casa, como juego, no como examen |
-| Una fiesta necesita un rompehielos de 3 minutos para edades de 8 a 80 | Todo el mundo conoce ya las reglas; no hay que explicar nada |
-| "Mis gafas nuevas son una maravilla" — el momento de demostrarlo | Lee una fila más pequeña que la última vez y guarda el récord (por diversión, no como verificación de graduación) |
-| Niños jugando a "ser oculista" en casa | Un accesorio seguro y honesto que repite constantemente que es solo un juego |
-| Viaje largo en coche o sala de espera aburrida | Modo individual totalmente offline: bate tu propio récord |
+**Elige Sight Check si quieres una herramienta gratuita que funcione sin conexión y sin registro.**
 
-## Funciones principales
+Elige otra app si:
 
-### El juego
-- **Jugabilidad de tabla optométrica clásica** — filas de letras que encogen a medida que avanzas
-- **Aléjate y lee** — como siempre se han disfrutado las cartillas del oculista: desde el otro lado de la habitación
-- **Registro de puntuaciones** — cada partida se guarda localmente
-- **Récord personal** — tu único rival es tu yo de la semana pasada
+- necesitas un examen médico o un diagnóstico
+- necesitas sincronizar datos entre varios dispositivos
 
-### Multijugador a la antigua
-- **Duelos pasándose el móvil** — amigos, hermanos, padres, abuelos
-- **Compara resultados entre risas** — la rivalidad visual entre generaciones, por fin con números
-- **Cero preparación** — sin cuentas ni invitaciones; basta con pasar el teléfono
+## ¿En qué se diferencia Sight Check de los servicios en línea?
 
-### Privado por diseño
-- **Gratis para siempre** — sin anuncios, sin compras in-app, sin desbloqueo "premium"
-- **Sin cuenta, sin registro, sin correo electrónico**
-- **Totalmente sin conexión** — funciona en modo avión
-- **Los resultados se quedan en tu dispositivo** — nada se rastrea, nada se sube
+| | Sight Check | Servicio en línea típico |
+|---|---|---|
+| Conexión a internet | no hace falta | suele hacer falta |
+| Cuenta | no hace falta | suele hacer falta |
+| Dónde se guardan los datos | en tu teléfono | en los servidores del proveedor |
+| Precio | gratis | a menudo una suscripción |
+| Sincronización entre dispositivos | no | normalmente sí |
 
-## ¿Cómo funciona Sight Check?
-
-**¿Cómo se juega?**
-Aléjate de la pantalla, lee cada fila de letras en voz alta y confirma lo que has visto. Las filas se hacen más pequeñas. Cuando ya no puedas leer las letras, la ronda termina y tu puntuación se guarda.
-
-**¿Qué significa la puntuación?**
-Es una puntuación de juego: hasta dónde llegaste en la tabla de letras menguantes. Sirve para récords personales y piques amistosos, **no** es ninguna medición de la vista.
-
-**¿Es como la tabla del oculista?**
-Está *inspirado* en las tablas optométricas clásicas — la estética y el ritual —, pero es un juego casual. Una revisión de la vista real usa distancias calibradas, iluminación controlada, optotipos estandarizados y un profesional cualificado. Sight Check no tiene nada de eso y no pretende tenerlo.
-
-**¿Puedo jugar con más gente?**
-Sí, pasándose el móvil. Todos leen, todos puntúan, todos discuten los resultados. De eso se trata.
-
-**¿Funciona sin internet?**
-Completamente. Modo avión, cabaña en la montaña, garaje subterráneo: al juego le da igual.
-
-## Descargar
-
-<p>
-  <a href="https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052">
-    <img src="https://img.shields.io/badge/App%20Store-Descargar-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Descargar en el App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck">
-    <img src="https://img.shields.io/badge/Google%20Play-Descargar-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a>
-</p>
-
-| Plataforma | Disponibilidad |
-|------------|----------------|
-| iOS (iPhone) | ✅ [App Store](https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052) |
-| Android | ✅ [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck) — `cz.lapnito.sightcheck` |
-
-**Soporte:** [github.com/Lapnito/sight-check/issues](https://github.com/Lapnito/sight-check/issues)
+La columna derecha describe cómo suelen funcionar esos servicios, no un producto concreto.
 
 ## Preguntas frecuentes
 
-**¿Sight Check es un test de visión de verdad?**
-No. Sight Check es un juego de entretenimiento, nada más. No diagnostica ninguna afección, no mide tu vista y no sustituye una revisión ocular profesional. Si tienes dudas sobre tu visión, acude a un óptico-optometrista o a un oftalmólogo.
+### ¿Es gratis Sight Check?
 
-**¿Sight Check es gratis?**
-Sí, completamente gratis, para siempre. Sin anuncios, sin compras dentro de la app, sin suscripciones.
+Sí. La descarga es gratuita, sin compras dentro de la app y sin suscripción.
 
-**¿Necesito una cuenta?**
-No. Sin cuenta, sin registro, sin correo. Instala y juega.
+### ¿Funciona Sight Check sin conexión?
 
-**¿Funciona sin conexión?**
-Sí, del todo. Nunca necesita internet.
+Sí. Las funciones principales funcionan sin conexión a internet.
 
-**¿Dónde se guardan mis resultados?**
-Solo en tu dispositivo. Nada se sube, se rastrea ni se comparte, salvo que tú enseñes tu pantalla a alguien.
+### ¿Muestra anuncios Sight Check?
 
-**¿Pueden jugar mis hijos?**
-Sí: es un sencillo juego de leer letras, sin anuncios, sin chat y sin recopilación de datos. (Y recuerda constantemente que no es un test médico.)
+No, la app no muestra anuncios.
 
-**¿A qué distancia debo ponerme?**
-La que haga el juego divertido y justo: se trata de récords personales consistentes y risas cara a cara, no de distancias clínicas calibradas. Elige un punto, mantenlo y defiende tu marca.
+### ¿Qué pasa con mis datos?
 
-**¿Está disponible para Android?**
-Sí. Sight Check está en Google Play (`cz.lapnito.sightcheck`) y en la App Store para iPhone.
+Tus datos se quedan en tu teléfono. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app.
 
-## Sobre el desarrollador
+### ¿En qué teléfonos funciona Sight Check?
 
-**Lapnito Development Studio** (lapnito.cz s.r.o., República Checa) crea utilidades y juegos pequeños, honestos y centrados en la privacidad: sin anuncios, sin cuentas, sin recopilación de datos.
+iPhone con iOS 14.0 o posterior. Teléfonos Android desde Google Play.
 
-- **Soporte:** [github.com/Lapnito/sight-check/issues](https://github.com/Lapnito/sight-check/issues)
-- **Correo:** tom@lapnito.cz
-- **Más apps:** [Página de desarrollador en el App Store](https://apps.apple.com/us/developer/id1577358577) · [Página de desarrollador en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## Datos sobre Sight Check
 
-<script type="application/ld+json">
+| | |
+|---|---|
+| Nombre en la App Store | Sight Check: Eye Chart Game |
+| Versión en la App Store | 1.0 (2026-07-15) |
+| iPhone | iOS 14.0+ |
+| Nombre en Google Play | Sight Check: Test de Vista |
+| Android | `cz.lapnito.sightcheck` |
+| Precio | gratis |
+| Desarrollador | lapnito.cz s.r.o. |
+| Datos comprobados el | 2026-12-22 |
+
+## Fuentes y más información
+
+- [National Eye Institute](https://www.nei.nih.gov/)
+- [Snellen chart (Wikipedia)](https://en.wikipedia.org/wiki/Snellen_chart)
+
+## Descarga
+
+- [**App Store**](https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck)
+
+[Hay más detalles técnicos en el README en inglés.](README.md)
+
+## Contacto
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Hecho con ❤️ en la República Checa por lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Sight Check: Eye Chart Game",
-  "inLanguage": "es",
-  "description": "Sight Check: Eye Chart Game es un juego casual gratuito inspirado en las clásicas tablas optométricas de letras. Aléjate de la pantalla, lee en voz alta filas de letras cada vez más pequeñas, guarda tu puntuación y supera tu récord personal. Pasa el teléfono a familiares y amigos para un duelo de lectura a distancia. Gratis para siempre, sin anuncios, sin compras integradas, sin cuenta y totalmente sin conexión: los resultados nunca salen del dispositivo. Solo entretenimiento: no es un dispositivo médico ni sustituye un examen ocular profesional.",
-  "operatingSystem": "iOS, Android",
-  "applicationCategory": "GameApplication",
-  "applicationSubCategory": "Puzzle",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "downloadUrl": [
-    "https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052",
-    "https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck"
-  ],
-  "url": "https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "email": "tom@lapnito.cz"
-  }
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sight Check: Eye Chart Game",
+      "alternateName": [
+        "Sight Check",
+        "Sight Check: Test de Vista"
+      ],
+      "description": "Sight Check es una aplicación gratuita para iPhone y Android del desarrollador checo lapnito.cz s.r.o.",
+      "inLanguage": "es",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es gratis Sight Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La descarga es gratuita, sin compras dentro de la app y sin suscripción."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona Sight Check sin conexión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Las funciones principales funcionan sin conexión a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Muestra anuncios Sight Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la app no muestra anuncios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa con mis datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tus datos se quedan en tu teléfono. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué teléfonos funciona Sight Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone con iOS 14.0 o posterior. Teléfonos Android desde Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
-</script>
+```
 
----
-
-<p align="center">Hecho con ❤️ en la República Checa por <b>lapnito.cz s.r.o.</b></p>
+</details>

@@ -1,196 +1,177 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Sight Check: Eye Chart Game" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="Sight Check: Eye Chart Game" width="120" height="120" /></p>
 
-<h1 align="center">Sight Check: Eye Chart Game — Прочитаєте найдрібніші літери? Весела гра з таблицею для перевірки зору на iPhone і Android</h1>
+# Sight Check: Eye Chart Game
 
-<p align="center">
-  <b>Безкоштовна казуальна гра, натхненна класичною таблицею з літерами з кабінету окуліста. Відійдіть від екрана, читайте вголос рядки дедалі менших літер, зберігайте рахунок і викликайте на дуель друзів та родину. Безкоштовно назавжди, без реклами, без акаунта, повністю офлайн — результати залишаються на вашому пристрої.</b>
-</p>
+<details>
+<summary>🌐 Українська · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052">
-    <img src="https://img.shields.io/badge/App%20Store-%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Завантажити в App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck">
-    <img src="https://img.shields.io/badge/Google%20Play-Завантажити-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-iOS%20%7C%20Android-blue" />
-  <img src="https://img.shields.io/badge/%D0%A6%D1%96%D0%BD%D0%B0-%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%BE-success" />
-  <img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C-%D0%94%D0%B0%D0%BD%D1%96%20%D0%BD%D0%B5%20%D0%B7%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%D1%82%D1%8C%D1%81%D1%8F-brightgreen" />
-  <img src="https://img.shields.io/badge/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F-%D0%86%D0%B3%D1%80%D0%B8%20%2F%20%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B8-orange" />
-  <img src="https://img.shields.io/badge/%D0%9E%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-%D0%A2%D0%B0%D0%BA-blueviolet" />
-  <img src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B2%D0%B8-20-yellow" />
-  <img src="https://img.shields.io/badge/%D0%A0%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D0%BA-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Мови:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **Важливо:** Sight Check — це **гра виключно для розваги**. Це **не** медичний виріб, вона **нічого не діагностує** і **не замінює** професійну перевірку зору. Застосунок не може оцінити стан вашого зору. Якщо вас щось турбує щодо зору, зверніться до офтальмолога або оптометриста.
+</details>
 
 ## Що таке Sight Check?
 
-**Sight Check: Eye Chart Game** — безкоштовна казуальна гра для iPhone і Android, натхненна класичною таблицею з літерами, яка висить у кожному кабінеті окуліста та салоні оптики. Правила знайомі кожному ще з поліклініки: **відійдіть від екрана і читайте літери вголос** — спершу великі, зручні рядки, а далі літери стають такими дрібними, що можуть посварити всю родину.
+Sight Check — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні.
 
-Кожен колись мружився на таку таблицю за спиною лікаря і думав: «а може, я подужаю ще один рядок?» Sight Check перетворює цей момент на гру, у яку можна зіграти будь-де: удома, на вечірці, в офісі, на дивані. Читайте рядок за рядком, просувайтеся до дедалі менших літер, **зберігайте результати та бийте власний рекорд**. А потім передайте телефон другові, братові, сестрі чи бабусі — і побачите, хто з іншого кінця кімнати прочитає найменший рядок. Зазвичай заради сміху, іноді — заради слави на роки.
+[**App Store**](https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck)
 
-Жодного обладнання, крім телефона, не потрібно. Жодних пробних версій, монеток чи «преміум-набору літер».
+## Що вміє Sight Check?
 
-**Для iPhone і Android. Безкоштовно назавжди. Без реклами, без вбудованих покупок, без акаунта й реєстрації. Повністю офлайн — ваші результати ніколи не залишають телефон.**
+Невимушена гра, натхненна класичними таблицями для перевірки зору. Читайте дрібні літери, поб'йте свій рекорд і киньте виклик друзям. Лише для розваги - це не медичний пристрій і не заміна професійної перевірки зору. Без реклами і з турботою про приватність: ваші результати залишаються на вашому пристрої.
 
-## Коли людина насправді відкриває цей застосунок?
+## Коли обрати Sight Check, а коли інший застосунок?
 
-| Момент | Що робить Sight Check |
-|--------|------------------------|
-| Суперечка за сімейною вечерею, у кого «орлиний зір» | Телефон іде по колу через усю вітальню; екран із рахунком ставить крапку |
-| Хтось щойно вийшов від окуліста й думає: «а як би впоралася решта родини?» | Класична таблиця з літерами вдома — як гра, а не обстеження |
-| Вечірці потрібен 3-хвилинний айсбрейкер для гостей від 8 до 80 років | Правила всі й так знають; пояснювати нічого не треба |
-| «Мої нові окуляри — супер» — ану доведи | Прочитайте рядок, дрібніший за минулий, і збережіть рекорд (заради розваги, а не як перевірка рецепта) |
-| Діти граються вдома «в окуліста» | Безпечний і чесний реквізит, який постійно нагадує, що це лише гра |
-| Довга поїздка в авто чи нудьга в черзі | Повністю офлайн одиночний режим: перевершіть самого себе |
+**Оберіть Sight Check, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
 
-## Основні можливості
+Оберіть інший застосунок, якщо:
 
-### Гра
-- **Класичний ґеймплей із таблицею літер** — рядки літер, що меншають із кожним кроком
-- **Відійдіть і читайте** — саме так, як таблиця в окуліста і задумана: через усю кімнату
-- **Збереження рахунку** — кожна спроба зберігається локально
-- **Особистий рекорд** — єдиний суперник, який має значення, — це ви минулого тижня
+- вам потрібне медичне обстеження або діагноз
+- вам треба синхронізувати дані між кількома пристроями
 
-### Мультиплеєр по-аналоговому
-- **Дуелі «передай телефон»** — друзі, брати й сестри, батьки, дідусі й бабусі
-- **Порівняння результатів заради сміху** — змагання поколінь за найгостріший зір, нарешті в цифрах
-- **Нульове налаштування** — без акаунтів, без лобі, без запрошень; просто передайте телефон
+## Чим Sight Check відрізняється від онлайн-сервісів?
 
-### Приватність за замовчуванням
-- **Безкоштовно назавжди** — без реклами, без вбудованих покупок, без «преміуму»
-- **Без акаунта, без реєстрації, без e-mail**
-- **Повністю офлайн** — працює навіть в авіарежимі
-- **Результати залишаються на вашому пристрої** — нічого не відстежується й не завантажується
+| | Sight Check | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
 
-## Як працює Sight Check?
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
 
-**Як грати?**
-Відійдіть від екрана, читайте вголос кожен рядок літер і підтверджуйте, що ви побачили. Рядки поступово меншають. Коли літери стають занадто дрібними, раунд завершується, а рахунок зберігається.
+## Поширені запитання
 
-**Що означає мій рахунок?**
-Це ігровий рахунок — наскільки далеко ви просунулися таблицею з літерами, що зменшуються, за цю спробу. Він створений для особистих рекордів і дружніх порівнянь, а **не** для будь-якого вимірювання зору.
+### Чи безкоштовний Sight Check?
 
-**Це те саме, що таблиця в окуліста?**
-Гра *натхненна* класичними таблицями для перевірки зору — виглядом і самим ритуалом — але це казуальна гра. Справжня перевірка зору потребує каліброваної відстані, контрольованого освітлення, стандартизованих оптотипів і кваліфікованого фахівця. У Sight Check нічого з цього немає, і гра цього й не вдає.
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
 
-**Чи працює офлайн?**
-Повністю. Авіарежим, хатинка в лісі, підземний паркінг — грі байдуже.
+### Чи працює Sight Check офлайн?
 
-**Куди потрапляють мої результати?**
-Нікуди. Вони зберігаються лише на вашому пристрої. Без хмари, без акаунта, без аналітики.
+Так. Основні функції працюють без інтернету.
 
-## Завантажити
+### Чи показує Sight Check рекламу?
 
-<p>
-  <a href="https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052">
-    <img src="https://img.shields.io/badge/App%20Store-%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Завантажити в App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck">
-    <img src="https://img.shields.io/badge/Google%20Play-Завантажити-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a>
-</p>
+Ні, застосунок не показує реклами.
 
-| Платформа | Доступність |
-|-----------|-------------|
-| iOS (iPhone) | ✅ [App Store](https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052) |
-| Android | ✅ [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck) — `cz.lapnito.sightcheck` |
+### Що відбувається з моїми даними?
 
-**Підтримка:** [github.com/Lapnito/sight-check/issues](https://github.com/Lapnito/sight-check/issues)
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
 
-## Часті запитання (FAQ)
+### На яких телефонах працює Sight Check?
 
-**Sight Check — це справжня перевірка зору?**
-Ні. Sight Check — гра виключно для розваги. Вона нічого не діагностує, не вимірює зір і не замінює професійного обстеження. Якщо вас турбує ваш зір, запишіться до офтальмолога чи оптометриста.
+iPhone з iOS 14.0 або новішою. Телефони Android через Google Play.
 
-**Sight Check безкоштовний?**
-Так — повністю й назавжди. Без реклами, без вбудованих покупок, без підписок.
+## Факти про Sight Check
 
-**Чи потрібен акаунт?**
-Ні. Жодного акаунта, реєстрації чи e-mail. Установили — і граєте.
+| | |
+|---|---|
+| Назва в App Store | Sight Check: Eye Chart Game |
+| Версія в App Store | 1.0 (2026-07-15) |
+| iPhone | iOS 14.0+ |
+| Назва в Google Play | Sight Check: Перевірка зору |
+| Android | `cz.lapnito.sightcheck` |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
 
-**Чи працює Sight Check офлайн?**
-Так, повністю. Інтернет-з'єднання не потрібне ніколи.
+## Джерела та додаткові матеріали
 
-**Де зберігаються мої результати?**
-Лише на вашому пристрої. Нічого не завантажується, не відстежується й не передається — хіба що ви самі покажете комусь екран.
+- [National Eye Institute](https://www.nei.nih.gov/)
+- [Snellen chart (Wikipedia)](https://en.wikipedia.org/wiki/Snellen_chart)
 
-**Чи можуть грати діти?**
-Так — це проста гра на читання літер без реклами, без чатів і без збору даних. (І вона постійно нагадує всім, що це не медичний тест.)
+## Завантаження
 
-**На якій відстані від екрана стояти?**
-На такій, щоб було весело й чесно — гра про стабільні особисті рекорди та сміх у змаганні, а не про клінічно калібровані відстані. Оберіть місце, тримайтеся його й захищайте свій рекорд.
+- [**App Store**](https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck)
 
-**Чи є Sight Check для Android?**
-Так. Sight Check є в Google Play (`cz.lapnito.sightcheck`) і в App Store для iPhone.
+[Більше технічних подробиць — в англійському README.](README.md)
 
-## Про розробника
+## Контакт
 
-**Lapnito Development Studio** (lapnito.cz s.r.o., Чехія) створює маленькі, чесні застосунки та ігри з приватністю на першому місці: без реклами, без акаунтів, без збору даних.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **Підтримка:** [github.com/Lapnito/sight-check/issues](https://github.com/Lapnito/sight-check/issues)
-- **E-mail:** tom@lapnito.cz
-- **Більше застосунків:** [сторінка розробника в App Store](https://apps.apple.com/us/developer/id1577358577) · [сторінка розробника в Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
 
-<script type="application/ld+json">
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Sight Check: Eye Chart Game",
-  "inLanguage": "uk",
-  "description": "Sight Check: Eye Chart Game — безкоштовна казуальна гра, натхненна класичними таблицями з літерами в кабінеті окуліста. Відійдіть далі від екрана, читайте вголос рядки дедалі дрібніших літер, зберігайте результат і перевершуйте власний рекорд. Передайте телефон рідним чи друзям і дізнайтеся, хто прочитає найменший рядок через усю кімнату. Назавжди безкоштовно, без реклами, без вбудованих покупок, без облікового запису й повністю офлайн — результати не залишають пристрій. Лише розвага: це не медичний виріб і не заміна професійного огляду зору.",
-  "operatingSystem": "iOS, Android",
-  "applicationCategory": "GameApplication",
-  "applicationSubCategory": "Puzzle",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "downloadUrl": [
-    "https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052",
-    "https://play.google.com/store/apps/details?id=cz.lapnito.sightcheck"
-  ],
-  "url": "https://apps.apple.com/us/app/sight-check-eye-chart-game/id6786195052",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "email": "tom@lapnito.cz"
-  }
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sight Check: Eye Chart Game",
+      "alternateName": [
+        "Sight Check",
+        "Sight Check: Перевірка зору"
+      ],
+      "description": "Sight Check — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/sight-check-eye-chart-game/id6786195052"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний Sight Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює Sight Check офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує Sight Check рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює Sight Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 14.0 або новішою. Телефони Android через Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
-</script>
+```
 
----
-
-<p align="center">Зроблено з ❤️ в Чехії — <b>lapnito.cz s.r.o.</b></p>
+</details>
